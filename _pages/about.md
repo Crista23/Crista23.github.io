@@ -36,7 +36,7 @@ latest_posts:
 
 <div role="alert" style="display: flow-root; border-left: 4px solid #17a2b8; background-color: rgba(23, 162, 184, 0.08); color: var(--global-text-color); padding: 1rem; border-radius: 4px; margin-bottom: 1rem;">
   <p style="margin-bottom: 0;">
-    🚀 <strong>Hiring at 💎 CRISTAL Lab:</strong> I am recruiting fully funded <strong>PhD students, Postdocs, and Research Interns</strong> to join our founding team! If you are interested in LLM alignment, AI safety, agentic reasoning, continual learning, or related topics, please see <a href="/cristal/" style="color: var(--global-theme-color);"><strong>application details</strong></a> (priority deadline Dec 15).
+    🚀 <strong>Hiring at 💎 CRISTAL Lab:</strong> I am recruiting <strong>PhD students, Postdocs, and Research Interns</strong> to join our founding team! If you are interested in LLM alignment, AI safety, agentic reasoning, continual learning, or related topics, please see <a href="/cristal/" style="color: var(--global-theme-color);"><strong>application details</strong></a> (priority deadline Dec 15).
   </p>
 </div>
 
