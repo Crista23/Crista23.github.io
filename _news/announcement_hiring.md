@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Hiring PhDs, Postdocs, and Research Interns at [💎 CRISTAL Lab](https://cristal-lab.ai) — [apply by Dec 15](https://career.cispa.de/jobs/cristal-lab-26-146)!
+Hiring PhDs, Postdocs, and Research Interns at [💎 CRISTAL Lab](https://cristal-lab.ai) - priority deadline Dec 15 [apply here](https://career.cispa.de/jobs/cristal-lab-26-146)
