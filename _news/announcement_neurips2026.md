@@ -5,5 +5,8 @@ inline: true
 related_posts: false
 ---
 
-Two papers featured at NeurIPS 2026: [Personalized LLM Alignment Should Be Counterfactually Verifiable](https://openreview.net/pdf?id=xL6LwLxBk2) (Position Paper Track) and [HyPerAlign: Interpretable Personalized LLM Alignment via Hypothesis Generation](https://arxiv.org/abs/2505.00038) (WiML Workshop) :sparkles:
+Two papers featured at NeurIPS 2026 :sparkles:<br>
+• [Personalized LLM Alignment Should Be Counterfactually Verifiable](https://openreview.net/pdf?id=xL6LwLxBk2) (Position Paper Track)<br>
+• [HyPerAlign: Interpretable Personalized LLM Alignment via Hypothesis Generation](https://arxiv.org/abs/2505.00038) (WiML Workshop)
+
 
