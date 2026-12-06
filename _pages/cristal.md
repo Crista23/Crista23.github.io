@@ -11,10 +11,17 @@ nav_order: 2
 
   <article>
   
-<div style="background-color: rgba(20, 184, 166, 0.08); border-left: 4px solid #14b8a6; padding: 1.25rem 1.5rem; margin: 1.5rem 0 2rem 0; border-radius: 4px;">
+<!-- <div style="background-color: rgba(20, 184, 166, 0.08); border-left: 4px solid #14b8a6; padding: 1.25rem 1.5rem; margin: 1.5rem 0 2rem 0; border-radius: 4px;">
   <h2 style="margin-top: 0; margin-bottom: 0.5rem; font-size: 1.5rem; font-weight: 600; color: inherit;">🚀 Open Positions: PhD, Postdoc &amp; Research Interns</h2>
   <p style="margin-bottom: 0; color: inherit; font-size: 1rem; line-height: 1.5;">
     We are recruiting fully funded researchers in <strong>Trustworthy AI &amp; Alignment</strong> at the CISPA Helmholtz Center for Information Security. Positions available as early as Fall 2026!
+  </p>
+</div> -->
+
+<div style="background-color: rgba(20, 184, 166, 0.08); border-left: 4px solid #14b8a6; padding: 1.25rem 1.5rem; margin: 1.5rem 0 2rem 0; border-radius: 4px;">
+  <h2 style="margin-top: 0; margin-bottom: 0.5rem; font-size: 1.5rem; font-weight: 600; color: inherit;">🚀 Open Positions: PhD, Postdoc &amp; Research Interns</h2>
+  <p style="margin-bottom: 0; color: inherit; font-size: 1rem; line-height: 1.5;">
+    We are recruiting fully funded researchers in <strong>Trustworthy AI &amp; Alignment</strong> at the CISPA Helmholtz Center for Information Security (priority deadline Dec 15).
   </p>
 </div>
 
